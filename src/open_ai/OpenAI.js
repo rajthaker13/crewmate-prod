@@ -5,8 +5,11 @@ const { Configuration, OpenAIApi } = require("openai");
 
 
 
+// const configuration = new Configuration({
+//     apiKey: 'REMOVED',
+// });
 const configuration = new Configuration({
-    apiKey: 'REMOVED',
+    apiKey: window.env.OPENAI_API_KEY
 });
 const openai = new OpenAIApi(configuration);
 
