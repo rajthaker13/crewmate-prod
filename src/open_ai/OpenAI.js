@@ -9,7 +9,7 @@ const { Configuration, OpenAIApi } = require("openai");
 //     apiKey: 'REMOVED',
 // });
 const configuration = new Configuration({
-    apiKey: window.env.OPENAI_API_KEY
+    apiKey: process.env.REACT_APP_API_KEY
 });
 const openai = new OpenAIApi(configuration);
 
