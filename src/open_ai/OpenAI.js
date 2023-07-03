@@ -3,11 +3,6 @@ import cosineSimilarity from 'cosine-similarity';
 const { Configuration, OpenAIApi } = require("openai");
 
 
-
-
-// const configuration = new Configuration({
-//     apiKey: 'REMOVED',
-// });
 const configuration = new Configuration({
     apiKey: process.env.REACT_APP_API_KEY
 });
