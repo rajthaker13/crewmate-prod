@@ -32,7 +32,7 @@ const SearchBar = (props) => {
 
         let email
         if (!auth.currentUser) {
-            email = 'sample3@example.com'
+            email = 'guest'
         }
         else {
             email = auth.currentUser.email
