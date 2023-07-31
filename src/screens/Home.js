@@ -36,7 +36,7 @@ function Home() {
             let email
 
             if (!auth.currentUser) {
-                email = "guest"
+                email = "sample3@example.com"
             }
             else {
                 email = auth.currentUser.email
