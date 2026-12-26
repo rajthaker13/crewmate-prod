@@ -92,7 +92,7 @@
   color: #fff;
   text-align: center;
   font-family: "DM Sans";
-  font-size: 80px;
+  font-size: clamp(38px, 5.6vw, 80px);
   font-style: normal;
   font-weight: 700;
   line-height: 1;
@@ -146,7 +146,9 @@
   font-size: 25px;
   font-style: normal;
   font-weight: 500;
-  line-height: 65.252px; /* 150% */
+  line-height: 1.5;
+  padding: 0 24px;
+  margin: 22px auto 28px;
 }
 
 .demo-button-container {
@@ -202,6 +204,14 @@
   width: auto;
   height: auto;
   text-align: center;
+}
+
+.login .mock-container > img {
+  display: block;
+  width: min(94vw, 1150px);
+  max-width: 100%;
+  height: auto;
+  margin-inline: auto;
 }
 
 .mock-container {

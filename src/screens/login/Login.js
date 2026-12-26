@@ -229,13 +229,13 @@ function Login(props) {
           </div>
           <div className="mock-container">
             {currentBrandIndex == 0 && (
-              <img src={require("../../assets/newLanding/mocks/1.png")}></img>
+              <img src={require("../../assets/newLanding/mocks/1.png")} alt={currentBrand + " community feed preview"} />
             )}
             {currentBrandIndex == 1 && (
-              <img src={require("../../assets/newLanding/mocks/2.png")}></img>
+              <img src={require("../../assets/newLanding/mocks/2.png")} alt={currentBrand + " community feed preview"} />
             )}
             {currentBrandIndex == 2 && (
-              <img src={require("../../assets/newLanding/mocks/3.png")}></img>
+              <img src={require("../../assets/newLanding/mocks/3.png")} alt={currentBrand + " community feed preview"} />
             )}
           </div>
           <div className="mock-container">
@@ -678,13 +678,13 @@ function Login(props) {
           </div>
           <div className="mock-container">
             {currentBrandIndex == 0 && (
-              <img src={require("../../assets/newLanding/mocks/1.png")}></img>
+              <img src={require("../../assets/newLanding/mocks/1.png")} alt={currentBrand + " community feed preview"} />
             )}
             {currentBrandIndex == 1 && (
-              <img src={require("../../assets/newLanding/mocks/2.png")}></img>
+              <img src={require("../../assets/newLanding/mocks/2.png")} alt={currentBrand + " community feed preview"} />
             )}
             {currentBrandIndex == 2 && (
-              <img src={require("../../assets/newLanding/mocks/3.png")}></img>
+              <img src={require("../../assets/newLanding/mocks/3.png")} alt={currentBrand + " community feed preview"} />
             )}
           </div>
           <div className="mock-container">
